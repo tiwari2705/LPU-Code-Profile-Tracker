@@ -1,0 +1,28 @@
+body {
+  background-color: #05060a;
+  color: #f8f9fa;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #ff7a18, #af002d 70%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.5);
+}
+
+.sidebar-profile-card {
+  min-height: 460px;
+}
+
+.profile-stat-card .display-6 {
+  font-size: 2.1rem;
+}
+
